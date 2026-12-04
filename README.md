@@ -2,11 +2,17 @@
 
 > A replayable, labeled testbed for evaluating self-adaptive wildlife-drone flight policies.
 
+**🏆 Best Artifact Award, ACSOS 2026** · **📄 [Read the paper on IEEE Xplore](https://ieeexplore.ieee.org/document/11767814/)**
+
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-blue.svg)](LICENSE)
 [![Data: CC-BY-4.0](https://img.shields.io/badge/data%20license-CC--BY--4.0-green.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![HF Dataset](https://img.shields.io/badge/🤗%20dataset-drone--maneuver--clips-yellow)](https://huggingface.co/datasets/imageomics/drone-maneuver-clips)
 [![HF Space](https://img.shields.io/badge/🤗%20demo-drone--maneuver--demo-orange)](https://huggingface.co/spaces/imageomics/drone-maneuver-demo)
 [![YouTube Tutorial](https://img.shields.io/badge/▶%20tutorial-YouTube-red)](https://youtu.be/CaVFkqExMNA)
+[![Best Artifact Award](https://img.shields.io/badge/🏆%20ACSOS%202026-Best%20Artifact%20Award-gold)](https://ieeexplore.ieee.org/document/11767814/)
+[![Paper](https://img.shields.io/badge/paper-IEEE%20Xplore-blue)](https://ieeexplore.ieee.org/document/11767814/)
+[![Paper DOI](https://img.shields.io/badge/paper%20DOI-10.1109%2FACSOS--C70952.2026.00057-blue)](https://doi.org/10.1109/ACSOS-C70952.2026.00057)
+[![Dataset DOI](https://img.shields.io/badge/dataset%20DOI-10.57967%2Fhf%2F12151-yellow)](https://doi.org/10.57967/hf/12151)
 <!-- [![DOI](https://zenodo.org/badge/DOI/xx.xxxx/zenodo.xxxxxxx.svg)](https://doi.org/xx.xxxx/zenodo.xxxxxxx) — add once the Zenodo DOI is minted -->
 
 <p align="center">
@@ -502,13 +508,38 @@ and cite them as well.
 
 ## Citation
 
-If you use this artifact, please cite **both** this repository and the artifact paper, plus the
+If you use this artifact, please cite the paper, the dataset, and this repository, plus the
 source datasets and standard.
 
-**This artifact (software):** see [`CITATION.cff`](CITATION.cff) (drives GitHub's "Cite this
-repository" box). Zenodo DOI forthcoming.
+**Paper** (🏆 Best Artifact Award, ACSOS 2026): [IEEE Xplore](https://ieeexplore.ieee.org/document/11767814/) · [DOI: 10.1109/ACSOS-C70952.2026.00057](https://doi.org/10.1109/ACSOS-C70952.2026.00057)
 
-**Artifact paper:** *(BibTeX forthcoming.)*
+```bibtex
+@inproceedings{kline2026maneuver,
+  title={A Maneuver-Indexed Testbed for Context-Aware Adaptive Wildlife Drones},
+  author={Kline, Jenna},
+  booktitle={2026 IEEE International Conference on Autonomic Computing and Self-Organizing Systems Companion (ACSOS-C)},
+  pages={216--221},
+  year={2026},
+  organization={IEEE},
+  doi={10.1109/ACSOS-C70952.2026.00057}
+}
+```
+
+**Dataset:** [Hugging Face](https://huggingface.co/datasets/imageomics/drone-maneuver-clips) · [DOI: 10.57967/hf/12151](https://doi.org/10.57967/hf/12151)
+
+```bibtex
+@misc{hdr_imageomics_institute_2026,
+    author    = { HDR Imageomics Institute },
+    title     = { drone-maneuver-clips (Revision c8bd2b2) },
+    year      = 2026,
+    url       = { https://huggingface.co/datasets/imageomics/drone-maneuver-clips },
+    doi       = { 10.57967/hf/12151 },
+    publisher = { Hugging Face }
+}
+```
+
+**This repository (software):** see [`CITATION.cff`](CITATION.cff) (drives GitHub's "Cite this
+repository" box). Zenodo DOI forthcoming.
 
 **Source datasets — KABR raw videos:** the clips in this artifact are derived from the KABR raw
 drone footage. Please cite **both** source datasets:
